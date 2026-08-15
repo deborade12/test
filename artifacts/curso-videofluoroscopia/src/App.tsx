@@ -107,6 +107,11 @@ function LandingPage() {
               <img src={courseImage} alt="Professora Cris Rangel e informações do curso de videofluoroscopia" />
               <div className="hero-image-tint" />
             </div>
+            <div className="hero-portrait" aria-hidden="true">
+              <img src={courseImage} alt="" />
+              <div className="hero-portrait-wash" />
+              <span>Cris Rangel</span>
+            </div>
             <div className="hero-date-card">
               <div className="date-label">Reserve na agenda</div>
               <div className="date-big">12<br />set.</div>
