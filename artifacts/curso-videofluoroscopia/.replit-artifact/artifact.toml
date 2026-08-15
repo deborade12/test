@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Curso de Videofluoroscopia da Deglutição"
+description = "Landing page responsiva para divulgação e inscrição no curso de atualização em videofluoroscopia da deglutição, com checkout preparado para Pix e cartão de crédito."
+version = "1.0.0"
+id = "artifacts/curso-videofluoroscopia"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19852
+
+[services.development]
+run = "pnpm --filter @workspace/curso-videofluoroscopia run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/curso-videofluoroscopia", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/curso-videofluoroscopia/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19852"
+BASE_PATH = "/"
