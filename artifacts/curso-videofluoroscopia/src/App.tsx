@@ -92,7 +92,14 @@ function LandingPage() {
         <div className="container-wide hero-grid">
           <div className="hero-copy-column">
             <div className="eyebrow"><span className="eyebrow-line" /> Curso de atualização presencial</div>
-            <h1 className="hero-title">Da imagem à <em>decisão clínica.</em></h1>
+            <div className="hero-title-row">
+              <h1 className="hero-title">Da imagem à <em>decisão clínica.</em></h1>
+              <div className="hero-portrait" aria-hidden="true">
+                <img src={courseImage} alt="" />
+                <div className="hero-portrait-wash" />
+                <span>Cris Rangel</span>
+              </div>
+            </div>
             <p className="hero-copy">
               Aprenda a raciocinar a partir da videofluoroscopia da deglutição para conduzir escolhas mais seguras, mais claras e baseadas em evidências.
             </p>
@@ -106,11 +113,6 @@ function LandingPage() {
             <div className="hero-image-frame">
               <img src={courseImage} alt="Professora Cris Rangel e informações do curso de videofluoroscopia" />
               <div className="hero-image-tint" />
-            </div>
-            <div className="hero-portrait" aria-hidden="true">
-              <img src={courseImage} alt="" />
-              <div className="hero-portrait-wash" />
-              <span>Cris Rangel</span>
             </div>
             <div className="hero-date-card">
               <div className="date-label">Reserve na agenda</div>
