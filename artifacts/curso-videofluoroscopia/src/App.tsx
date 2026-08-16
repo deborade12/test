@@ -192,13 +192,6 @@ function LandingPage() {
 
       <section className="section professor-section" id="professora">
         <div className="container-wide professor-grid">
-          <div className="professor-profile" aria-label="Perfil da professora Cris Rangel">
-            <img className="professor-profile-photo" src={professorPhoto} alt="Cris Rangel" />
-            <div className="professor-profile-top"><span>PR</span><span>Instituto de Ensino</span></div>
-            <div className="professor-profile-name">Cris<br /><em>Rangel</em></div>
-            <div className="professor-profile-line" />
-            <div className="professor-profile-bottom"><BadgeCheck size={16} /> Fonoaudiologia clínica</div>
-          </div>
           <div className="professor-copy">
             <div className="section-kicker">A professora</div>
             <h2 className="section-title">Com quem você vai aprender</h2>
@@ -211,6 +204,13 @@ function LandingPage() {
               <li><BadgeCheck size={16} /><span>Pesquisadora do Núcleo de Estudo em Deglutição e Disfagia — UFF.</span></li>
               <li><BadgeCheck size={16} /><span>Mestre em Ambiente, Sociedade e Desenvolvimento pela UFRJ.</span></li>
             </ul>
+          </div>
+          <div className="professor-profile" aria-label="Perfil da professora Cristiane Rangel">
+            <img className="professor-profile-photo" src={professorPhoto} alt="Cristiane Rangel" />
+            <div className="professor-profile-top"><span>PR</span><span>Instituto de Ensino</span></div>
+            <div className="professor-profile-name">Cris<br /><em>Rangel</em></div>
+            <div className="professor-profile-line" />
+            <div className="professor-profile-bottom"><BadgeCheck size={16} /> Fonoaudiologia clínica</div>
           </div>
         </div>
       </section>
