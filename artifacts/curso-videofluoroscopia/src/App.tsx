@@ -202,8 +202,15 @@ function LandingPage() {
           <div className="professor-copy">
             <div className="section-kicker">A professora</div>
             <h2 className="section-title">Com quem você vai aprender</h2>
-            <p className="section-lead">Cris Rangel é fonoaudióloga, especialista em disfagia e videofluoroscopia da deglutição. Nesta formação, compartilha um jeito de pensar que nasce da prática e se apoia na ciência.</p>
-            <div className="credential"><BadgeCheck size={17} /> Cris Rangel · CRFa 1-10759</div>
+            <p className="section-lead professor-intro"><strong>Cristiane Rangel</strong><br />Fonoaudióloga · CRFa 1-10759</p>
+            <ul className="professor-bio-list">
+              <li><BadgeCheck size={16} /><span>Fonoaudióloga do Serviço de Videofluoroscopia da Deglutição da UNICOR — Centro Neurocardiológico, em Macaé.</span></li>
+              <li><BadgeCheck size={16} /><span>Capacitação em Videofluoroscopia da Deglutição pelo Laboratório de Motilidade Digestiva da UFRJ.</span></li>
+              <li><BadgeCheck size={16} /><span>Atualização em Videofluoroscopia da Deglutição pelo Instituto Brasileiro de Disfagia.</span></li>
+              <li><BadgeCheck size={16} /><span>Habilitada no método ASPEKT-C de avaliação videofluoroscópica da deglutição.</span></li>
+              <li><BadgeCheck size={16} /><span>Pesquisadora do Núcleo de Estudo em Deglutição e Disfagia — UFF.</span></li>
+              <li><BadgeCheck size={16} /><span>Mestre em Ambiente, Sociedade e Desenvolvimento pela UFRJ.</span></li>
+            </ul>
           </div>
         </div>
       </section>

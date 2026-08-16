@@ -211,9 +211,12 @@
 .professor-profile-bottom { position: absolute; left: 30px; bottom: 28px; display: inline-flex; align-items: center; gap: 9px; color: rgba(239, 244, 231, .76); font-family: var(--app-font-mono); font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; }
 .professor-profile-bottom svg { color: hsl(var(--accent)); }
 .professor-copy .section-title { max-width: 520px; }
-.professor-copy .section-lead { margin: 23px 0 28px; }
-.credential { display: inline-flex; gap: 10px; align-items: center; border-top: 1px solid hsl(var(--border)); padding-top: 17px; color: hsl(var(--primary)); font-family: var(--app-font-mono); font-size: .69rem; letter-spacing: .05em; }
-.credential svg { color: hsl(var(--accent-foreground)); }
+.professor-copy .section-lead { margin: 23px 0 24px; }
+.professor-intro { color: hsl(var(--primary)); font-family: var(--app-font-mono); font-size: .78rem; line-height: 1.7; letter-spacing: .04em; }
+.professor-intro strong { font-family: var(--app-font-serif); font-size: 1.45rem; letter-spacing: -.03em; }
+.professor-bio-list { display: grid; gap: 13px; margin: 0; padding: 20px 0 0; border-top: 1px solid hsl(var(--border)); list-style: none; }
+.professor-bio-list li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; align-items: start; color: hsl(var(--muted-foreground)); font-size: .78rem; line-height: 1.5; }
+.professor-bio-list svg { flex: none; margin-top: 2px; color: hsl(var(--accent-foreground)); }
 .details-section { background: hsl(var(--card)); }
 .details-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; }
 .details-card { border: 1px solid hsl(var(--border)); border-radius: 17px; padding: 30px; background: hsl(var(--card)); }
