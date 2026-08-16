@@ -2,7 +2,6 @@ import { useState, type FormEvent } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
-  Activity,
   BadgeCheck,
   BookOpen,
   CalendarDays,
@@ -18,12 +17,12 @@ import {
   MoveRight,
   PlayCircle,
   ShieldCheck,
-  ScanLine,
   Sparkles,
   UsersRound,
   X,
 } from 'lucide-react';
 import { Link, Route, Switch, useLocation } from 'wouter';
+import courseVideo from '@assets/videofluoro_editado_1786899442240.mp4';
 
 type PaymentMethod = 'pix' | 'card';
 
@@ -104,23 +103,16 @@ function LandingPage() {
             <div className="hero-note"><ShieldCheck size={15} /><span>Para fonoaudiólogos e estudantes que querem decidir melhor na prática.</span></div>
           </div>
           <div className="hero-visual">
-            <div className="clinical-visual" aria-label="Resumo visual do percurso clínico">
+            <div className="clinical-visual">
+              <video className="clinical-video" src={courseVideo} autoPlay muted loop playsInline aria-label="Vídeo de videofluoroscopia da deglutição" />
+              <div className="clinical-video-shade" />
               <div className="clinical-visual-top">
-                <span className="clinical-label"><ScanLine size={15} /> Leitura clínica</span>
+                <span className="clinical-label">Leitura clínica</span>
                 <span className="clinical-status"><i /> 12 horas</span>
               </div>
-              <div className="clinical-grid-lines" aria-hidden="true" />
-              <div className="clinical-visual-center">
-                <div className="clinical-orbit clinical-orbit-one" />
-                <div className="clinical-orbit clinical-orbit-two" />
-                <div className="clinical-core"><Activity size={29} /><strong>VF</strong><small>deglutição</small></div>
-              </div>
-              <div className="clinical-flow" aria-hidden="true">
-                <span>imagem</span><b>→</b><span>raciocínio</span><b>→</b><span>conduta</span>
-              </div>
-              <div className="clinical-visual-bottom">
-                <span>Interpretação de achados</span>
-                <strong>Decisões baseadas em evidências</strong>
+              <div className="clinical-video-caption">
+                <span>Videofluoroscopia da deglutição</span>
+                <strong>Da imagem à tomada de decisão</strong>
               </div>
             </div>
             <div className="hero-date-card">

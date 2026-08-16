@@ -135,28 +135,17 @@
 .hero-note { display: flex; gap: 9px; margin-top: 21px; color: hsl(var(--muted-foreground)); font-size: .75rem; }
 .hero-note svg { color: hsl(var(--primary)); flex: none; margin-top: 1px; }
 .hero-visual { position: relative; min-height: 560px; }
-.clinical-visual { position: absolute; inset: 0 32px 26px 0; overflow: hidden; border-radius: 22px 22px 22px 5px; box-shadow: var(--shadow-lift); background: linear-gradient(145deg, hsl(190 63% 23%), hsl(184 57% 30%) 58%, hsl(170 42% 38%)); color: hsl(var(--primary-foreground)); transform: rotate(1.2deg); }
-.clinical-visual::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 58% 38%, rgba(240, 197, 72, .23), transparent 26%), linear-gradient(120deg, transparent 42%, rgba(218, 238, 224, .08) 42.2%, transparent 42.5%); pointer-events: none; }
+.clinical-visual { position: absolute; inset: 0 32px 26px 0; overflow: hidden; border-radius: 22px 22px 22px 5px; box-shadow: var(--shadow-lift); background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+.clinical-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: hsl(var(--primary)); }
+.clinical-video-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 38, 47, .52), rgba(5, 38, 47, .04) 42%, rgba(5, 38, 47, .62)); pointer-events: none; }
 .clinical-visual-top { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 23px 26px; font-family: var(--app-font-mono); font-size: .62rem; letter-spacing: .09em; text-transform: uppercase; }
 .clinical-label, .clinical-status { display: inline-flex; align-items: center; gap: 8px; }
 .clinical-label { color: hsl(var(--accent)); }
-.clinical-status { color: rgba(240, 244, 231, .72); }
+.clinical-status { color: rgba(240, 244, 231, .86); }
 .clinical-status i { width: 7px; height: 7px; border-radius: 50%; background: hsl(var(--accent)); box-shadow: 0 0 0 5px rgba(236, 193, 49, .13); }
-.clinical-grid-lines { position: absolute; inset: 77px 27px 103px; opacity: .16; background-image: linear-gradient(rgba(228, 241, 229, .55) 1px, transparent 1px), linear-gradient(90deg, rgba(228, 241, 229, .55) 1px, transparent 1px); background-size: 38px 38px; mask-image: linear-gradient(to bottom, transparent, black 12%, black 88%, transparent); }
-.clinical-visual-center { position: absolute; top: 47%; left: 53%; width: 190px; height: 190px; transform: translate(-50%, -50%); }
-.clinical-orbit { position: absolute; border: 1px solid rgba(231, 244, 232, .35); border-radius: 50%; }
-.clinical-orbit-one { inset: 18px 0 18px; transform: rotate(35deg) scaleX(.58); }
-.clinical-orbit-two { inset: 0 18px; transform: rotate(-35deg) scaleX(.58); }
-.clinical-core { position: absolute; inset: 47px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); box-shadow: 0 0 0 12px rgba(240, 197, 72, .11), 0 20px 35px rgba(5, 38, 47, .18); }
-.clinical-core svg { opacity: .8; }
-.clinical-core strong { font-family: var(--app-font-serif); font-size: 1.7rem; line-height: .9; letter-spacing: -.05em; }
-.clinical-core small { margin-top: 6px; font-family: var(--app-font-mono); font-size: .48rem; text-transform: uppercase; letter-spacing: .08em; }
-.clinical-flow { position: absolute; left: 28px; right: 28px; bottom: 83px; display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 8px; align-items: center; border-top: 1px solid rgba(228, 241, 229, .2); border-bottom: 1px solid rgba(228, 241, 229, .2); padding: 14px 0; font-family: var(--app-font-mono); font-size: .58rem; text-transform: uppercase; letter-spacing: .07em; }
-.clinical-flow span { text-align: center; color: rgba(240, 244, 231, .78); }
-.clinical-flow b { color: hsl(var(--accent)); font-size: .95rem; font-weight: 400; }
-.clinical-visual-bottom { position: absolute; left: 28px; right: 28px; bottom: 24px; display: flex; flex-direction: column; gap: 4px; }
-.clinical-visual-bottom span { color: hsl(var(--accent)); font-family: var(--app-font-mono); font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; }
-.clinical-visual-bottom strong { font-family: var(--app-font-serif); font-size: 1.12rem; letter-spacing: -.025em; }
+.clinical-video-caption { position: absolute; z-index: 2; left: 28px; right: 28px; bottom: 24px; display: flex; flex-direction: column; gap: 4px; }
+.clinical-video-caption span { color: hsl(var(--accent)); font-family: var(--app-font-mono); font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; }
+.clinical-video-caption strong { font-family: var(--app-font-serif); font-size: 1.12rem; letter-spacing: -.025em; }
 .hero-date-card { position: absolute; right: 0; top: 42px; width: 172px; padding: 18px 17px; background: hsl(var(--accent)); color: hsl(var(--accent-foreground)); border-radius: 5px 18px 18px 18px; box-shadow: var(--shadow-soft); }
 .hero-date-card .date-label { font-family: var(--app-font-mono); font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
 .hero-date-card .date-big { font-family: var(--app-font-serif); font-size: 2.15rem; line-height: .9; letter-spacing: -.05em; margin: 8px 0 8px; }
