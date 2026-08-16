@@ -199,11 +199,12 @@
 .timeline-row p { color: hsl(var(--muted-foreground)); font-size: .82rem; line-height: 1.55; max-width: 600px; margin: 0; }
 .professor-section { background: hsl(var(--secondary)); }
 .professor-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: center; }
-.professor-profile { position: relative; height: 450px; overflow: hidden; border-radius: 5px 28px 28px 28px; padding: 28px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); box-shadow: var(--shadow-soft); }
+.professor-profile { position: relative; height: 450px; overflow: hidden; border-radius: 5px 28px 28px 28px; padding: 28px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); box-shadow: var(--shadow-soft); isolation: isolate; }
+.professor-profile-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+.professor-profile::after { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(5, 38, 47, .3) 0%, rgba(5, 38, 47, .03) 38%, rgba(5, 38, 47, .82) 100%); pointer-events: none; }
 .professor-profile::before { content: ''; position: absolute; width: 300px; height: 300px; right: -92px; bottom: -110px; border: 1px solid rgba(228, 240, 226, .25); border-radius: 50%; box-shadow: 0 0 0 24px rgba(228, 240, 226, .05), 0 0 0 48px rgba(228, 240, 226, .04); }
 .professor-profile-top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; color: rgba(239, 244, 231, .62); font-family: var(--app-font-mono); font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; }
 .professor-profile-top span:first-child { color: hsl(var(--accent)); font-family: var(--app-font-serif); font-size: 1.2rem; font-weight: 700; letter-spacing: -.05em; }
-.professor-profile-mark { position: absolute; top: 105px; left: 30px; color: rgba(239, 244, 231, .11); font-family: var(--app-font-serif); font-size: 10rem; line-height: .8; letter-spacing: -.15em; }
 .professor-profile-name { position: absolute; z-index: 1; left: 30px; bottom: 95px; font-family: var(--app-font-serif); font-size: 3.2rem; line-height: .82; letter-spacing: -.07em; }
 .professor-profile-name em { color: hsl(var(--accent)); font-style: normal; }
 .professor-profile-line { position: absolute; left: 30px; right: 30px; bottom: 70px; height: 1px; background: rgba(239, 244, 231, .24); }

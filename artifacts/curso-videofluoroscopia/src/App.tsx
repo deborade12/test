@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { Link, Route, Switch, useLocation } from 'wouter';
 import courseVideo from '@assets/videofluoro_editado_1786899442240.mp4';
+import professorPhoto from '@assets/Cris_Rangel_1786899969661.jpg';
 
 type PaymentMethod = 'pix' | 'card';
 
@@ -192,15 +193,15 @@ function LandingPage() {
       <section className="section professor-section" id="professora">
         <div className="container-wide professor-grid">
           <div className="professor-profile" aria-label="Perfil da professora Cris Rangel">
+            <img className="professor-profile-photo" src={professorPhoto} alt="Cris Rangel" />
             <div className="professor-profile-top"><span>PR</span><span>Instituto de Ensino</span></div>
-            <div className="professor-profile-mark">CR</div>
             <div className="professor-profile-name">Cris<br /><em>Rangel</em></div>
             <div className="professor-profile-line" />
             <div className="professor-profile-bottom"><BadgeCheck size={16} /> Fonoaudiologia clínica</div>
           </div>
           <div className="professor-copy">
-            <div className="section-kicker">Quem conduz</div>
-            <h2 className="section-title">Experiência clínica que cabe na conversa.</h2>
+            <div className="section-kicker">A professora</div>
+            <h2 className="section-title">Com quem você vai aprender</h2>
             <p className="section-lead">Cris Rangel é fonoaudióloga, especialista em disfagia e videofluoroscopia da deglutição. Nesta formação, compartilha um jeito de pensar que nasce da prática e se apoia na ciência.</p>
             <div className="credential"><BadgeCheck size={17} /> Cris Rangel · CRFa 1-10759</div>
           </div>
