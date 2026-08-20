@@ -22,7 +22,7 @@ import {
   X,
 } from 'lucide-react';
 import { Link, Route, Switch, useLocation } from 'wouter';
-import courseVideo from '@assets/videofluoro_editado_1786899442240.mp4';
+import courseVideo from '@assets/videofluoro_editado_sem_audio.mp4';
 import professorPhoto from '@assets/Cris_Rangel_1786899969661.jpg';
 
 type PaymentMethod = 'pix' | 'card';
